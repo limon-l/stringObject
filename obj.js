@@ -24,7 +24,9 @@ let student = {
 
 // let students = { name, roll, sec, class};
 
-let boyos = student['roll', 'age', 'sec', 'name'];
+// let boyos = student['roll', 'age', 'sec', 'name']; //Print the last one
+
+let boyos = student['name'];
 
 console.log(boyos);
 
